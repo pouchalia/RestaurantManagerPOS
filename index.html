@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14251f"><meta name="description" content="نظام إدارة المطاعم ونقاط البيع">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+<title>Restaurant Manager POS</title>
+</head>
+<body>
+<header class="topbar">
+  <div><div class="brand">🍽️ Restaurant Manager</div><small id="branchLabel">الفرع الرئيسي</small></div>
+  <div class="top-actions"><select id="branchSelect" aria-label="Branch"></select><button id="langBtn" class="ghost">FR</button></div>
+</header>
+<div class="layout">
+<aside class="sidebar" id="nav">
+<button data-page="dashboard" class="active">▦ <span data-i="dashboard">الرئيسية</span></button>
+<button data-page="pos">＋ <span data-i="pos">نقطة البيع</span></button>
+<button data-page="kitchen">♨ <span data-i="kitchen">المطبخ</span></button>
+<button data-page="inventory">▤ <span data-i="inventory">المخزون</span></button>
+<button data-page="recipes">▧ <span data-i="recipes">الوصفات</span></button>
+<button data-page="purchases">🛒 <span data-i="purchases">المشتريات</span></button>
+<button data-page="accounting">◷ <span data-i="accounting">المحاسبة</span></button>
+<button data-page="people">♙ <span data-i="people">الموظفون</span></button>
+<button data-page="partners">♧ <span data-i="partners">الموردون والزبائن</span></button>
+<button data-page="reports">▥ <span data-i="reports">التقارير</span></button>
+<button data-page="settings">⚙ <span data-i="settings">الإعدادات</span></button>
+</aside>
+<main id="content"><div class="loading">جاري تجهيز قاعدة البيانات المحلية...</div></main>
+</div>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
